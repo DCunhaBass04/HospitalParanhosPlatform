@@ -1,0 +1,40 @@
+' 
+' User Story: As an Admin,  I want to register new backoffice users (e.g., doctors, nurses, technicians, admins) via an out-of-band process, so that they can access the backoffice system with appropriate permissions.
+'
+' Acceptance Criteria:
+' 
+' - Backoffice users (e.g., doctors, nurses, technicians) are registered by an Admin via an internal process, not via self-registration.
+' - Admin assigns roles (e.g., Doctor, Nurse, Technician) during the registration process.
+' - Registered users receive a one-time setup link via email to set their password and activate their account.
+' - The system enforces strong password requirements for security.
+' - A confirmation email is sent to verify the user’s registration.
+
+@startuml
+
+title US1 - Level 2 View
+
+actor Admin as U
+participant "Web Application" as web
+participant "Backoffice API" as api
+
+U -> web : Create new Backoffice User\nwith attributes (including Role)
+activate U
+activate web
+web -> api : Create new Backoffice User\nwith attributes (including Role)
+activate api
+
+api -> api : Validades patient profile
+api -> : Creates account and gets token
+
+api -> api : Logs user creation
+api -> web : Return Token
+deactivate api
+web -> U : Return Token
+deactivate web
+deactivate U
+
+' E a parte do email?
+
+
+
+@enduml

@@ -1,0 +1,32 @@
+{
+    "sqltools.connections": [
+        {
+            "mysqlOptions": {
+                "authProtocol": "default",
+                "enableSsl": "Disabled"
+            },
+            "previewLimit": 50,
+            "server": "vsgate-s1.dei.isep.ipp.pt",
+            "port": 10694,
+            "driver": "MySQL",
+            "name": "IAM",
+            "database": "projeto5sem_iam",
+            "username": "root",
+            "password": "42DctTV7IC0F"
+        },
+        {
+            "mysqlOptions": {
+                "authProtocol": "default",
+                "enableSsl": "Disabled"
+            },
+            "previewLimit": 50,
+            "server": "vsgate-s1.dei.isep.ipp.pt",
+            "port": 10641,
+            "driver": "MySQL",
+            "name": "PROJETO",
+            "database": "projeto5sem",
+            "username": "root",
+            "password": "63t7a2nv0hey"
+        }
+    ]
+}
